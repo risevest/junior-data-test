@@ -1,6 +1,6 @@
 # Junior Data Analyst Assessment
 
-Welcome to the Rise Senior Data Analyst take-home test! This assessment is designed to evaluate your analytical, statistical, and problem-solving skills.
+Welcome to the Rise Junior Data Analyst take-home test! This assessment is designed to evaluate your analytical, statistical, and problem-solving skills.
 
 You will find two files in this folder:
 - `user_acquisition.csv`: Contains data on user sign-ups and their first actions.
